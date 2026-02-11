@@ -1,13 +1,74 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial">
         <title>Pre-Quiz JMR</title>
+        <link rel="stylesheet" href="style.css">
     </head>
 
     <body>
+        
+        <section>
+            <header>
+                <nav>
+                    <a href="#registro">Register</a>
+                    <a href="#lista">List</a>
+                </nav>
+            </header>
 
+            <main>
+                <section class="hero">
+                    <h1>Pre-Quiz Web</h1>
+                    <p>Welcome to this HTML form, practicing skills</p>
+                    <button id="btnFocus" type="button">Sign up</button>
+                </section>
 
-        <h1>Pre-Quiz Web</h1>
+                <section id="registro" class="card">
+                    <form id="formRegistro">
+                        <label for="nombre">Name</label>
+                        <input
+                        id="nombre"
+                        minlength="3"
+                        required
+                        placeholder="Your name"
+                        />
+                    
+                        <label for="email">Email</label>
+                        <input
+                        id="email"
+                        type="email"
+                        required
+                        placeholder="email@example.com"
+                        />
+                    
+                        <label for="rol">Select role</label>
+                        <select id="rol" required>
+                            <option value="est">Student</option>
+                            <option value="doc">Professor</option>
+                            <option value="na">N/A</option>
+                        </select>
+
+                        <input id="terms" type="checkbox"/>
+                        <label for="terms">Accept terms and conditions</label>
+
+                        <button type="submit" class="btn primary">Submit registration</button>
+
+                    </form>
+                </section>
+
+                <section id="lista" class="card">
+                    <form>
+                        <label for="newItem">Add item</label>
+                        <input id="newItem" minlength="4" placeholder="Enter new item here">
+                        <button type="submit">Add</button>
+                    </form>
+                </section>
+                
+            </main>
+            <footer></footer>
+        </section>
+
+        <script src="app.js"></script>
 
     </body>
 
